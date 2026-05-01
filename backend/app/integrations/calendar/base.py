@@ -1,0 +1,9 @@
+from typing import Protocol
+
+
+class CalendarProvider(Protocol):
+    def create_event(self, user_id: str, event: dict) -> dict: ...
+
+    def list_events(self, user_id: str, start: str, end: str) -> list[dict]: ...
+
+    def delete_event(self, user_id: str, event_id: str) -> bool: ...
