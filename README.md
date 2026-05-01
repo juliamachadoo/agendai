@@ -4,6 +4,10 @@
 O AGENDai é um assistente pessoal inteligente que permite ao usuário gerenciar sua agenda pelo WhatsApp, usando linguagem natural.
 O foco deste MVP é simples, direto e funcional: um único usuário, uma agenda, um WhatsApp.
 
+## 📚 Documentação Completa
+A documentação hiper detalhada do MVP está em:
+- `DOCUMENTACAO_COMPLETA_AGENDAI_MVP.md`
+
 ## 🎯 Objetivo do MVP
 Validar se um assistente conversacional pode:
 - Entender mensagens como
